@@ -36,13 +36,13 @@ Which file types had errors? Every file types as mentioned above
 ```
 Other Filename that does not follow snake naming-convention.
 ```
-|----|    | a/Project-Aurora/Settings/KeyboardLayoutManager.cs
-|----|    | a/Project-Aurora/Profiles/XCOM/Control_XCOM.xaml.cs
-|----|    | a/Project-Aurora/Profiles/CSGO/CSGOProfileManager.cs
-|----|    | a/Project-Aurora/Profiles/Payday 2/GSI/Nodes/WeaponsNode.cs
-|----|    | a/Project-Aurora/Devices/Corsair/CorsairDevice.cs
-|----|    | a/Project-Aurora/EffectsEngine/Functions/EffectPoint.cs
-|----|    | a/Project-Aurora/Profiles/Magic_Duels_2012/MagicDuels2012ProfileManager.cs
+| a/Project-Aurora/Settings/KeyboardLayoutManager.cs
+| a/Project-Aurora/Profiles/XCOM/Control_XCOM.xaml.cs
+| a/Project-Aurora/Profiles/CSGO/CSGOProfileManager.cs
+| a/Project-Aurora/Profiles/Payday 2/GSI/Nodes/WeaponsNode.cs
+| a/Project-Aurora/Devices/Corsair/CorsairDevice.cs
+| a/Project-Aurora/EffectsEngine/Functions/EffectPoint.cs
+| a/Project-Aurora/Profiles/Magic_Duels_2012/MagicDuels2012ProfileManager.cs
 ```
 
 and many more ...
