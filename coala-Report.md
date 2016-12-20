@@ -25,13 +25,14 @@ Which file types are not supported? none
 Which file types had errors? Every file types as mentioned above
 
 ## Errors
-
+```
 |    | [NORMAL] FilenameBear:
 |    | Filename does not follow snake naming-convention.
 |----|    | a/Project-Aurora/Pointers/RocketLeague.json
 |    |++++| b/Project-Aurora/Pointers/rocket_league.json
 [INFO][03:44:46] Applied 'ShowPatchAction' on 'Project-Aurora/Pointers/RocketLeague.json' from 'FilenameBear'.
-
+```
+```
 |----|    | a/Project-Aurora/Settings/KeyboardLayoutManager.cs
 |----|    | a/Project-Aurora/Profiles/XCOM/Control_XCOM.xaml.cs
 |----|    | a/Project-Aurora/Profiles/CSGO/CSGOProfileManager.cs
@@ -40,18 +41,22 @@ Which file types had errors? Every file types as mentioned above
 |----|    | a/Project-Aurora/EffectsEngine/Functions/EffectPoint.cs
 |----|    | a/Project-Aurora/Profiles/Magic_Duels_2012/MagicDuels2012ProfileManager.cs
 |----|    | ...
+```
 
+```
 Project-Aurora/Themes/MetroDark/Theme.Colors.xaml
 |   1| <ResourceDictionary•xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"•xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"•xmlns:d="http://schemas.microsoft.com/expression/blend/2008"•xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"•xmlns:vsm•="clr-namespace:System.Windows;assembly=PresentationFramework"•mc:Ignorable="d">
 |    | [NORMAL] InvalidLinkBear:
 |    | Broken link - unable to connect to http://schemas.microsoft.com/winfx/2006/xaml/presentation (HTTP Error: 404)
 [WARNING][03:44:47] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
+```
+```
 Project-Aurora/Controls/EditorResources/ResizeDecorator.xaml
 |   2| ••••••••••••••••••••xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 |    | [NORMAL] InvalidLinkBear:
 |    | Broken link - unable to connect to http://schemas.microsoft.com/winfx/2006/xaml (HTTP Error: 404)
-
+```
+```
 Other broken link :
 | http://schemas.openxmlformats.org/markup-compatibility/2006
 | http://schemas.microsoft.com/expression/blend/2008
@@ -60,7 +65,9 @@ Other broken link :
 | http://schemas.codeplex.com/elysium/params
 | http://www.hardcodet.net/taskbar
 | https://www.microsoft.com/en-us/download/details.aspx?id=48145
+```
 
+```
 Aurora-LeagueLogiLEDWrapper/stdafx.h
 |   8| #include•"targetver.h"
 |    | [NORMAL] CPPCleanBear:
@@ -125,44 +132,55 @@ Aurora-LeagueLogiLEDWrapper/stdafx.h
 |  21|  21|     return;
 |  22|  22| }
 [INFO][03:45:02] Applied 'ShowPatchAction' on 'Aurora-LightFXWrapper/Aurora-LightFXWrapper.cpp' from 'GNUIndentBear'.
+```
 
+```
 Script Examples/example_py_script.py
 |   6| from•Aurora•import•Global
 |    | [NORMAL] PycodestyleBear (E402):
 |    | E402 module level import not at top of file'
-
+```
+```
 Script Examples/example_py_script.py
 |   7| from•Aurora.Settings•import•KeySequence
 |    | [NORMAL] PycodestyleBear (E402):
 |    | E402 module level import not at top of file'
-
+```
+```
 Script Examples/example_py_script.py
 |   8| from•Aurora.Devices•import•DeviceKeys
 |    | [NORMAL] PycodestyleBear (E402):
 |    | E402 module level import not at top of file'
-
+```
+```
 Script Examples/example_py_script.py
 |   9| from•Aurora.EffectsEngine•import•EffectLayer
 |    | [NORMAL] PycodestyleBear (E402):
 |    | E402 module level import not at top of file'
-
+```
+```
 Script Examples/example_py_script.py
 |  10| from•System.Drawing•import•Color
 |    | [NORMAL] PycodestyleBear (E402):
 |    | E402 module level import not at top of file'
-
+```
+```
 Script Examples/example_py_script.py
 |  11| import•System
 |    | [NORMAL] PycodestyleBear (E402):
 |    | E402 module level import not at top of file'
-
+```
+```
 Script Examples/example_py_script.py
 |  15| class•main():
 |    | [NORMAL] PycodestyleBear (E302):
 |    | E302 expected 2 blank lines, found 1'
-
+```
+```
 |...
+```
 
+```
 |    | [NORMAL] MarkdownBear:
 |    | The text does not comply to the set style.
 |----|    | /app/README.md
@@ -824,41 +842,50 @@ Script Examples/example_py_script.py
 |    | 266|+- twitch.tv/fearsc | Faceit.com
 [03:46:41] Applied 'ShowPatchAction' on 'README.md' from 'MarkdownBear'.
 [INFO]|    | 267|+- Warblade
+```
 
+```
 README.md
 |   2| ![Aurora•Logo](https://dl.dropboxusercontent.com/u/30675690/Aurora/aurora_logo_256x256.png)
 |    | [NORMAL] LineLengthBear:
 |    | Line is longer than allowed. (91 > 79)
-
+```
+```
 README.md
 |   4| [Link•to•Aurora's•webpage,•includes•some•demos•and•changelogs](http://aurora.lastbullet.net)
 |    | [NORMAL] LineLengthBear:
 |    | Line is longer than allowed. (92 > 79)
-
+```
+```
 README.md
 |   7| Project•Aurora•is•a•utility•that•unifies•RGB•lighting•devices•across•different•brands•and•enables•them•to•work•alongside•each•other,•all•while•adding•and•improving•RGB•lighting•support•for•various•games•that•previous[03:46:41] Applied 'ShowPatchAction' on 'README.md' from 'MarkdownBear'.
 •had•none•or•little•RGB•lighting•support.•Aurora•is•mainly•written•in•C#,•but•has•C++•components•to•implement•native•support•for•other•games.•Aurora•has•native•support•for•Dota•2,•Counter-Strike:•Global•Offensive,•Grand•Theft•Auto•V,•Rocket•League,•PAYDAY•2,•The•Division,•League•of•Legends,•Hotline•Miami,•The•Talos•Principle,•Battlefield•3,•Blacklight:•Retribution,•Magic:•The•Gathering•-•Duels•of•the•Planeswalkers•2012,•Middle-earth:•Shadow•of•Mordor,•Serious•Sam•3,•Robot•Roller-Derby•Disco•Dodgeball,•XCOM:•Enemy•Unknown,•Evolve•Stage•2,•Metro:•Last•Light,•and•Guild•Wars•2.
 |    | [NORMAL] LineLengthBear:
 |    | Line is longer than allowed. (796 > 79)
-
+```
+```
 README.md
 |  17| *•Sotware•:•Make•sure•to•have•installed•[Visual•C++•Redistributable•Packages•for•Visual•Studio•2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)•and•[Microsoft•.NET•Framework•4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653)
 |    | [NORMAL] LineLengthBear:
 |    | Line is longer than allowed. (263 > 79)
-
+```
+```
 README.md
 |  22| 1.•First•of•all,•make•sure•that•your•PC•meets•the•requirements•listed•above.•Also•make•sure•that•you•have•[Visual•C++•Redistributable•Packages•for•Visual•Studio•2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)•and•[Microsoft•.NET•Framework•4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653)•installed.
 |    | [NORMAL] LineLengthBear:
 |    | Line is longer than allowed. (340 > 79)
-
+```
+```
 README.md
 |  23| 2.•Download•the•latest•release•from•[here](https://github.com/antonpup/Aurora/releases/latest).
 |    | [NORMAL] LineLengthBear:
 |    | Line is longer than allowed. (95 > 79)
-
+```
 README.md
 |  24| 3.•Extract•the•archive•anywhere•on•your•computer.•Preferably•keep•it•in•a•location•you•can•easily•access.
 |    | [NORMAL] LineLengthBear:
 |    | Line is longer than allowed. (105 > 79)
-
+```
+```
 |...
+```
