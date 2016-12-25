@@ -130,7 +130,7 @@ The log length has exceeded the limit of 4 MB (this usually means that the test 
 
 The job has been terminated
 ```
-Thus, we can't auto-fix using the patch result as the process was terminated in the middle of the build. See coala/coala#3351
+Thus, we can't auto-fix using the patch result as the process was terminated in the middle of the build. See [coala/coala#3351] (https://github.com/coala/coala/issues/3351).
 
 # Manual lint removal results
 https://travis-ci.org/GnarledHarpy06/Aurora/builds/186565352
