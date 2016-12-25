@@ -121,21 +121,18 @@ README.md
 
 and many more on README.md
 
-## Auto-fixes
-https://travis-ci.org/GnarledHarpy06/Aurora/jobs/185408039
-
-Status: Red
-```
-The log length has exceeded the limit of 4 MB (this usually means that the test suite is raising the same exception over and over).
-
-The job has been terminated
-```
-Thus, we can't auto-fix using the patch result as the process was terminated in the middle of the build. See [coala/coala#3351] (https://github.com/coala/coala/issues/3351).
-
 # Manual lint removal results
 https://travis-ci.org/GnarledHarpy06/Aurora/builds/186565352
+
 https://clbin.com/GceCu
+
 Status: Green
 
 ## File types
 Which file types did you succeed to lint (clean)? .h, .cpp, .cs, .py, .md, .json, .XAML, .YML
+
+Which file types still have errors? none
+
+Which bears still report errors? none
+
+## Analysis
