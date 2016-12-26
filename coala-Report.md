@@ -137,7 +137,7 @@ Which bears still report errors? none
 
 ## Analysis
 
-Here Pycodestylebear will show `E128 continuation line under-indented for visual indent'`
+Here Pycodestylebear will show `E128 continuation line under-indented for visual indent'` even if the previous line is a comment. Comment indentation shouldn't be more important than it's coherence.
 ```
 |  57|  57|      def SendColorToDevice(self, color, forced):
 |  58|  58|          # Check if device's current color is the same,
