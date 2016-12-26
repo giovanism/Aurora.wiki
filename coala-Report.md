@@ -136,3 +136,18 @@ Which file types still have errors? none
 Which bears still report errors? none
 
 ## Analysis
+
+Here Pycodestylebear will show `E128 continuation line under-indented for visual indent'`
+```
+|  57|  57|      def SendColorToDevice(self, color, forced):
+|  58|  58|          # Check if device's current color is the same,
+|  59|  59|          # no need to update if they are the same 
+|    |  60| +        # NOTE: Do not have any logging during color set for performance 
+|    |  61| +        #       reasons. Only use logging for debugging
+|  60|  62|          if not self.CompareColors(color, self.device_color) or forced:
+|  61|    | -            # NOTE: Do not have any logging during color set for performance
+|  62|    | -            #       reasons. Only use logging for debugging
+|  63|  63|              Global.logger.LogLine("[PY Script] Sent a color, "
+|  64|  64|                  + str(color) + " to the device")
+|  65|  65|
+```
