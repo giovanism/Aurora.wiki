@@ -175,4 +175,3 @@ Project-Aurora/kb_layouts/Corsair/layout.intl.json
 |    | [NORMAL] JSONFormatBear:
 |    | This file does not contain parsable JSON. 'Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)'
 ```
-## Error log
