@@ -136,8 +136,26 @@ Which file types still have errors? none
 Which bears still report errors? none
 
 ## Analysis
+It's just weird that there is no option to set this off in `GNUIndentBear`.
+```
+| 143|    |-	FN_DECLSPEC LFX_RESULT STDCALL LFX_GetNumDevices(unsigned int* const);
+|    | 143|+	FN_DECLSPEC LFX_RESULT STDCALL LFX_GetNumDevices (unsigned int *const);
+```
 
-Here Pycodestylebear will show `E128 continuation line under-indented for visual indent'` even if the previous line is a comment. Comment indentation shouldn't be more important than it's coherence.
+Both `CPPCleanBear` and `CSharpLintBear` fail to reference other file in the same project.
+```
+Aurora-LightFXWrapper/dllmain.cpp
+|  24| BOOL•APIENTRY•DllMain(HMODULE•hModule,
+|    | [NORMAL] CPPCleanBear:
+|    | 'DllMain' not found in any directly #included header
+```
+```
+Project-Aurora/Profiles/Generic_Application/GenericApplicationSettings.cs
+|   1| usingâ€¢Aurora.Settings;
+|    | [MAJOR] CSharpLintBear:
+|    | The type or namespace name `Settings' does not exist in the namespace `Aurora'. Are you missing an assembly reference?
+```
+Here `Pycodestylebear` will show `E128 continuation line under-indented for visual indent'` even if the previous line is a comment. Comment's coherence should be preserved.
 ```
 |  57|  57|      def SendColorToDevice(self, color, forced):
 |  58|  58|          # Check if device's current color is the same,
@@ -151,3 +169,7 @@ Here Pycodestylebear will show `E128 continuation line under-indented for visual
 |  64|  64|                  + str(color) + " to the device")
 |  65|  65|
 ```
+JSON
+
+
+## Error log
