@@ -169,7 +169,7 @@ Here `Pycodestylebear` will show `E128 continuation line under-indented for visu
 |  64|  64|                  + str(color) + " to the device")
 |  65|  65|
 ```
-`JSONFormatBear` also give error message just because the file uses utf-8 BOM. See [coala/coala-bears#1205](https://github.com/coala/coala-bears/issues/1205)
+`JSONFormatBear` also fail to parse a json just because it uses utf-8 BOM. See [coala/coala-bears#1205](https://github.com/coala/coala-bears/issues/1205)
 ```
 Project-Aurora/kb_layouts/Corsair/layout.intl.json
 |    | [NORMAL] JSONFormatBear:
