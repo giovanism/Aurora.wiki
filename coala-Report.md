@@ -142,7 +142,7 @@ It's just weird that there is no option to set this off in `GNUIndentBear`.
 |    | 143|+	FN_DECLSPEC LFX_RESULT STDCALL LFX_GetNumDevices (unsigned int *const);
 ```
 
-Both `CPPCleanBear` and `CSharpLintBear` fail to reference other file in the same project.
+Both `CPPCleanBear` and `CSharpLintBear` fail to reference other file in the same project. See [coala/coala-bears#1185](https://github.com/coala/coala-bears/issues/1185)
 ```
 Aurora-LightFXWrapper/dllmain.cpp
 |  24| BOOL•APIENTRY•DllMain(HMODULE•hModule,
@@ -169,7 +169,10 @@ Here `Pycodestylebear` will show `E128 continuation line under-indented for visu
 |  64|  64|                  + str(color) + " to the device")
 |  65|  65|
 ```
-JSON
-
-
+`JSONFormatBear` also give error message just because the file uses utf-8 BOM. See [coala/coala-bears#1205](https://github.com/coala/coala-bears/issues/1205)
+```
+Project-Aurora/kb_layouts/Corsair/layout.intl.json
+|    | [NORMAL] JSONFormatBear:
+|    | This file does not contain parsable JSON. 'Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)'
+```
 ## Error log
